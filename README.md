@@ -1,46 +1,89 @@
-Python Bug Fixing Toolkit
+# Python Bug Fixing Toolkit
+
+[![Python Tests](https://github.com/Arjunkumar-tech/python-bug-fixing-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/Arjunkumar-tech/python-bug-fixing-toolkit/actions/workflows/tests.yml)
+
+![Python](https://img.shields.io/badge/Python-3.12%2B-blue)
+![Tests](https://img.shields.io/badge/tests-6%20passed-success)
 
 A practical Python debugging and error-handling portfolio project.
 
-Features
+## Features
 
 - Safe mathematical operations
 - Input and data validation
-- File handling with proper exceptions
+- File handling with exception handling
+- Reusable Python functions
 - Automated testing using pytest
-- Clear and reusable Python functions
+- GitHub Actions CI
 
-Project Structure
+## Project Structure
 
-- "examples/" — Reusable Python examples
-- "tests/" — Automated test cases
+```text
+python-bug-fixing-toolkit/
+├── examples/
+│   ├── __init__.py
+│   ├── division_fix.py
+│   ├── data_validation.py
+│   └── file_handling.py
+├── tests/
+│   └── test_examples.py
+├── .github/
+│   └── workflows/
+│       └── tests.yml
+├── requirements.txt
+└── README.md
+```
 
-Installation
+## Installation
 
+```bash
 git clone https://github.com/Arjunkumar-tech/python-bug-fixing-toolkit.git
 cd python-bug-fixing-toolkit
 pip install -r requirements.txt
+```
 
-Run Tests
+## Run Tests
 
-python -m pytest -q
+```bash
+python -m pytest tests/ -v
+```
 
-Example
+Current test suite: 6 tests passed locally.
 
+GitHub Actions CI: Successful.
+
+## Example
+
+```python
 from examples.division_fix import safe_divide
 
-print(safe_divide(100, 5))
+result = safe_divide(100, 5)
+print(result)
+```
 
 Expected output:
 
+```text
 20.0
+```
 
-Purpose
+## Skills Demonstrated
 
-Created as a practical portfolio project demonstrating Python debugging, validation, exception handling, and testing.
+- Python debugging
+- Exception handling
+- Input validation
+- File handling
+- Unit testing
+- Continuous Integration
 
-Author
+## Scope
+
+This is a portfolio demonstration of common Python debugging patterns. It is not an automatic repair engine for arbitrary Python projects.
+
+## Author
 
 Arjun Kumar
 
-GitHub: https://github.com/Arjunkumar-tech
+GitHub:
+https://github.com/Arjunkumar-tech
+
